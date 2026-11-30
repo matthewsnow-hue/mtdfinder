@@ -203,7 +203,7 @@ PENV="https://www.gov.uk/guidance/penalties-for-making-tax-digital-for-income-ta
 SA_CONTACT="https://www.gov.uk/find-hmrc-contacts/self-assessment-general-enquiries"
 TAXHELP="https://www.gov.uk/tax-help"
 # Why-now line shown inside the checker result (site.js copies template "why-<outcome>").
-# Penalty clause: 2026 to 2027 updates (deadlines up to 7 May 2027) get no points; later ones do. site.js shows the
+# Penalty clause (from_apr_2026 joiners): first MTD tax year 2026 to 2027 (deadlines up to 7 May 2027) gets no points for late quarterly updates; from 7 Aug 2027 they do (GOV.UK penalties page, 19 Nov 2026). site.js shows the
 # right one from the next deadline, so the line doesn't go stale. Sources: QU, SIGN, PEN.
 _PEN_SWITCH=_dt.date(2027,5,7)
 def _pen(k):
@@ -211,8 +211,8 @@ def _pen(k):
     return f'<span data-pen="{k}"{" hidden" if hide else ""}>'
 WHY={
  "from_apr_2026":f"<strong>Why act now:</strong> your next quarterly update covers {_dl('period')} and is due by <strong>{_dl('full')}</strong> ({_src(QU)}). You need to be signed up and have compatible software to send it ({_src(SIGN,'HMRC: sign up')}). "
-   +_pen("pre")+f"HMRC won't give penalty points for late quarterly updates in 2026 to 2027, but you must send them before you can submit your tax return ({_src(QU)}).</span>"
-   +_pen("post")+f"Each late quarterly update now gets a penalty point, and 4 points means a £200 penalty ({_src(PEN)}).</span>"
+   +_pen("pre")+f"HMRC won't give penalty points for late quarterly updates in your first tax year in MTD (2026 to 2027 if you joined in April 2026), but you must send them before you can submit your tax return, and a late tax return still gets a point ({_src(PEN,'HMRC: penalties')}).</span>"
+   +_pen("post")+f"From your second tax year in MTD (2027 to 2028 if you joined in April 2026), each missed quarterly update deadline gets a penalty point, and 4 points means a £200 penalty ({_src(PEN,'HMRC: penalties')}).</span>"
    +' <span data-after="2026-11-07" hidden>Missed 7 November? See <a href="guides/missed-quarterly-deadline/">what to do now</a>.</span>',   # A-055 action 2: shown by site.js from 7 Nov 2026 (browser date), no rebuild needed
  "from_apr_2027":f"<strong>No rush, but don't leave it late:</strong> use the time before 6 April 2027 to choose software. HMRC says to check the software meets your needs before you sign up ({_src(SIGN,'HMRC: sign up')}).",
  "from_apr_2028":f"<strong>Nothing to do yet.</strong> We can remind you nearer the time, and tell you if the dates change.",
