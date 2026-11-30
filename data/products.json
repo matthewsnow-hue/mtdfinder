@@ -1,8 +1,8 @@
 {
  "source": "HMRC: Find software that works with Making Tax Digital for Income Tax",
  "source_url": "https://www.tax.service.gov.uk/find-making-tax-digital-income-tax-software/",
- "last_checked": "2026-11-23",
- "count": 185,
+ "last_checked": "2026-11-30",
+ "count": 187,
  "products": [
   {
    "id": "3659",
@@ -413,14 +413,11 @@
     "Individual software",
     "Standard update period (6 April to 5 April)",
     "Software that creates digital records",
-    "Sole trader"
-   ],
-   "in_development": [
+    "Sole trader",
     "UK interest",
-    "Employment (PAYE)",
     "UK dividends",
-    "State Pension income",
-    "Private pension incomes",
+    "Foreign dividends",
+    "Foreign interest",
     "Private pension contributions",
     "Construction Industry Scheme",
     "Charitable giving",
@@ -428,8 +425,14 @@
     "Marriage Allowance",
     "Voluntary Class 2 National Insurance"
    ],
-   "cis": false,
-   "mobile_app": null
+   "in_development": [
+    "Employment (PAYE)",
+    "State Pension income",
+    "Private pension incomes"
+   ],
+   "cis": true,
+   "mobile_app": null,
+   "detail_checked": "2026-11-30"
   },
   {
    "id": "3599",
@@ -1480,6 +1483,7 @@
     "UK property",
     "Foreign property",
     "UK interest",
+    "Employment (PAYE)",
     "UK dividends",
     "Foreign dividends",
     "Foreign interest",
@@ -1492,14 +1496,14 @@
     "High Income Child Benefit Charge"
    ],
    "in_development": [
-    "Employment (PAYE)",
     "State Pension income",
     "Private pension incomes",
     "Partner income from a partnership",
     "Capital Gains"
    ],
    "cis": true,
-   "mobile_app": null
+   "mobile_app": null,
+   "detail_checked": "2026-11-30"
   },
   {
    "id": "3641",
@@ -2546,14 +2550,23 @@
     "UK property",
     "Foreign property",
     "UK interest",
+    "Employment (PAYE)",
     "UK dividends",
+    "State Pension income",
     "Foreign dividends",
     "Foreign interest",
-    "Charitable giving"
+    "Private pension contributions",
+    "Construction Industry Scheme",
+    "Charitable giving",
+    "Student Loan",
+    "Marriage Allowance",
+    "Voluntary Class 2 National Insurance",
+    "High Income Child Benefit Charge"
    ],
    "in_development": [],
-   "cis": false,
-   "mobile_app": null
+   "cis": true,
+   "mobile_app": null,
+   "detail_checked": "2026-11-30"
   },
   {
    "id": "3339",
@@ -3040,7 +3053,7 @@
    "bridging": true,
    "vat": false,
    "welsh": false,
-   "hmrc_assist": false,
+   "hmrc_assist": true,
    "sole_trader": true,
    "landlord": true,
    "foreign_property": true,
@@ -3054,6 +3067,7 @@
     "Standard update period (6 April to 5 April)",
     "Calendar update period (1 April to 31 March)",
     "Bridging software that connects to records",
+    "HMRC Assist (Submission Feedback)",
     "Sole trader",
     "UK property",
     "Foreign property"
@@ -3077,7 +3091,8 @@
     "High Income Child Benefit Charge"
    ],
    "cis": false,
-   "mobile_app": null
+   "mobile_app": null,
+   "detail_checked": "2026-11-30"
   },
   {
    "id": "3267",
@@ -3388,7 +3403,7 @@
   },
   {
    "id": "3126",
-   "name": "Absolute Excel Income Tax Filer",
+   "name": "Absolute Excel Income Tax Filer/Top Up Tax",
    "website": "https://www.absoluteexcelincometaxfiler.co.uk",
    "hmrc_url": "https://www.tax.service.gov.uk/find-making-tax-digital-income-tax-software/product-details?productId=3126",
    "free_version": false,
@@ -3432,10 +3447,12 @@
     "Employment (PAYE)",
     "State Pension income",
     "Private pension incomes",
-    "Partner income from a partnership"
+    "Partner income from a partnership",
+    "Capital Gains"
    ],
    "cis": true,
-   "mobile_app": null
+   "mobile_app": null,
+   "detail_checked": "2026-11-30"
   },
   {
    "id": "3369",
@@ -4045,7 +4062,7 @@
    "name": "MTDKit",
    "website": "https://mtdkit.com",
    "hmrc_url": "https://www.tax.service.gov.uk/find-making-tax-digital-income-tax-software/product-details?productId=3608",
-   "free_version": false,
+   "free_version": true,
    "creates_records": true,
    "bridging": false,
    "vat": true,
@@ -4056,9 +4073,10 @@
    "foreign_property": true,
    "submissions": "Quarterly updates, Tax return",
    "income_sources": "Sole trader, UK property, Foreign property",
-   "price": "Paid – check vendor",
+   "price": "Free version available",
    "featured": false,
    "ready": [
+    "Free version",
     "Agent software",
     "Individual software",
     "Standard update period (6 April to 5 April)",
@@ -4071,24 +4089,25 @@
     "Cognitive impairments",
     "Sole trader",
     "UK property",
-    "Foreign property"
-   ],
-   "in_development": [
+    "Foreign property",
     "UK interest",
-    "Employment (PAYE)",
     "UK dividends",
     "State Pension income",
-    "Private pension incomes",
     "Private pension contributions",
     "Construction Industry Scheme",
     "Charitable giving",
-    "Student Loan",
     "Marriage Allowance",
     "Voluntary Class 2 National Insurance",
     "High Income Child Benefit Charge"
    ],
-   "cis": false,
-   "mobile_app": null
+   "in_development": [
+    "Employment (PAYE)",
+    "Private pension incomes",
+    "Student Loan"
+   ],
+   "cis": true,
+   "mobile_app": null,
+   "detail_checked": "2026-11-30"
   },
   {
    "id": "3455",
@@ -4476,6 +4495,7 @@
     "UK dividends",
     "State Pension income",
     "Private pension incomes",
+    "Partner income from a partnership",
     "Foreign dividends",
     "Foreign interest",
     "Private pension contributions",
@@ -4487,11 +4507,11 @@
     "High Income Child Benefit Charge"
    ],
    "in_development": [
-    "Partner income from a partnership",
     "Capital Gains"
    ],
    "cis": true,
-   "mobile_app": null
+   "mobile_app": null,
+   "detail_checked": "2026-11-30"
   },
   {
    "id": "3135",
@@ -4696,10 +4716,10 @@
    "welsh": false,
    "hmrc_assist": false,
    "sole_trader": true,
-   "landlord": false,
-   "foreign_property": false,
+   "landlord": true,
+   "foreign_property": true,
    "submissions": "Quarterly updates",
-   "income_sources": "Sole trader",
+   "income_sources": "Sole trader, UK property, Foreign property",
    "price": "Free version available",
    "featured": false,
    "ready": [
@@ -4714,7 +4734,9 @@
     "Deafness or impaired hearing",
     "Motor or physical difficulties",
     "Cognitive impairments",
-    "Sole trader"
+    "Sole trader",
+    "UK property",
+    "Foreign property"
    ],
    "in_development": [
     "UK interest",
@@ -4735,7 +4757,7 @@
    ],
    "cis": false,
    "mobile_app": null,
-   "detail_checked": "2026-11-16"
+   "detail_checked": "2026-11-30"
   },
   {
    "id": "3557",
@@ -4908,11 +4930,13 @@
     "Private pension incomes",
     "Private pension contributions",
     "Student Loan",
+    "Marriage Allowance",
     "Voluntary Class 2 National Insurance",
     "High Income Child Benefit Charge"
    ],
    "cis": true,
-   "mobile_app": null
+   "mobile_app": null,
+   "detail_checked": "2026-11-30"
   },
   {
    "id": "3458",
@@ -5834,9 +5858,9 @@
    "hmrc_assist": false,
    "sole_trader": false,
    "landlord": true,
-   "foreign_property": false,
+   "foreign_property": true,
    "submissions": "Quarterly updates",
-   "income_sources": "UK property",
+   "income_sources": "UK property, Foreign property",
    "price": "Paid – check vendor",
    "featured": false,
    "ready": [
@@ -5846,15 +5870,16 @@
     "Calendar update period (1 April to 31 March)",
     "Software that creates digital records",
     "Bridging software that connects to records",
-    "UK property"
+    "UK property",
+    "Foreign property",
+    "UK dividends",
+    "Foreign dividends"
    ],
    "in_development": [
     "UK interest",
     "Employment (PAYE)",
-    "UK dividends",
     "State Pension income",
     "Private pension incomes",
-    "Foreign dividends",
     "Foreign interest",
     "Private pension contributions",
     "Construction Industry Scheme",
@@ -5867,7 +5892,7 @@
    ],
    "cis": false,
    "mobile_app": null,
-   "detail_checked": "2026-11-23"
+   "detail_checked": "2026-11-30"
   },
   {
    "id": "3378",
@@ -6279,11 +6304,27 @@
     "Deafness or impaired hearing",
     "Motor or physical difficulties",
     "Cognitive impairments",
-    "UK property"
+    "UK property",
+    "UK interest",
+    "Employment (PAYE)",
+    "UK dividends",
+    "State Pension income",
+    "Private pension incomes",
+    "Partner income from a partnership",
+    "Foreign dividends",
+    "Foreign interest",
+    "Private pension contributions",
+    "Charitable giving",
+    "Capital Gains",
+    "Student Loan",
+    "Marriage Allowance",
+    "Voluntary Class 2 National Insurance",
+    "High Income Child Benefit Charge"
    ],
    "in_development": [],
    "cis": false,
-   "mobile_app": null
+   "mobile_app": null,
+   "detail_checked": "2026-11-30"
   },
   {
    "id": "3336",
@@ -6298,9 +6339,9 @@
    "hmrc_assist": false,
    "sole_trader": false,
    "landlord": true,
-   "foreign_property": false,
+   "foreign_property": true,
    "submissions": "Quarterly updates",
-   "income_sources": "UK property",
+   "income_sources": "UK property, Foreign property",
    "price": "Paid – check vendor",
    "featured": false,
    "ready": [
@@ -6310,14 +6351,15 @@
     "Calendar update period (1 April to 31 March)",
     "Software that creates digital records",
     "Bridging software that connects to records",
-    "UK property"
+    "UK property",
+    "Foreign property",
+    "UK dividends",
+    "Foreign dividends"
    ],
    "in_development": [
     "UK interest",
     "Employment (PAYE)",
-    "UK dividends",
     "State Pension income",
-    "Foreign dividends",
     "Foreign interest",
     "Private pension contributions",
     "Construction Industry Scheme",
@@ -6329,7 +6371,8 @@
     "High Income Child Benefit Charge"
    ],
    "cis": false,
-   "mobile_app": null
+   "mobile_app": null,
+   "detail_checked": "2026-11-30"
   },
   {
    "id": "3602",
@@ -8136,7 +8179,7 @@
    "bridging": false,
    "vat": true,
    "welsh": false,
-   "hmrc_assist": false,
+   "hmrc_assist": true,
    "sole_trader": true,
    "landlord": true,
    "foreign_property": false,
@@ -8149,6 +8192,7 @@
     "Standard update period (6 April to 5 April)",
     "Software that creates digital records",
     "Making Tax Digital for VAT",
+    "HMRC Assist (Submission Feedback)",
     "Sole trader",
     "UK property"
    ],
@@ -8170,7 +8214,6 @@
     "Deafness or impaired hearing",
     "Motor or physical difficulties",
     "Cognitive impairments",
-    "HMRC Assist (Submission Feedback)",
     "Foreign property",
     "Employment (PAYE)",
     "State Pension income",
@@ -8184,7 +8227,7 @@
     "Voluntary Class 2 National Insurance",
     "High Income Child Benefit Charge"
    ],
-   "detail_checked": "2026-11-23",
+   "detail_checked": "2026-11-30",
    "tax_return_status": "In development",
    "source_submission_summary": "Quarterly updates, Tax return"
   },
@@ -8724,6 +8767,7 @@
     "Private pension contributions",
     "Construction Industry Scheme",
     "Charitable giving",
+    "Capital Gains",
     "Student Loan",
     "Marriage Allowance",
     "Voluntary Class 2 National Insurance",
@@ -8736,15 +8780,139 @@
     "Agent software",
     "Bridging software that connects to records",
     "Making Tax Digital for VAT",
-    "HMRC Assist (Submission Feedback)",
-    "Capital Gains"
+    "HMRC Assist (Submission Feedback)"
    ],
-   "detail_checked": "2026-11-23",
+   "detail_checked": "2026-11-30",
    "name_checked": null,
    "tax_return_status": "In development",
    "source_submission_summary": "Quarterly updates, Tax return"
+  },
+  {
+   "id": "3746",
+   "name": "SansDrama",
+   "website": "https://www.sansdrama.com/",
+   "hmrc_url": "https://www.tax.service.gov.uk/find-making-tax-digital-income-tax-software/product-details?productId=3746",
+   "free_version": false,
+   "creates_records": true,
+   "bridging": false,
+   "vat": false,
+   "welsh": false,
+   "hmrc_assist": false,
+   "sole_trader": true,
+   "landlord": false,
+   "foreign_property": false,
+   "submissions": "Quarterly updates",
+   "income_sources": "Sole trader",
+   "price": "Paid – check vendor",
+   "featured": false,
+   "ready": [
+    "Individual software",
+    "Standard update period (6 April to 5 April)",
+    "Software that creates digital records",
+    "Sole trader"
+   ],
+   "in_development": [
+    "Employment (PAYE)",
+    "Private pension contributions"
+   ],
+   "cis": false,
+   "mobile_app": null,
+   "not_included": [
+    "Free version",
+    "Agent software",
+    "Calendar update period (1 April to 31 March)",
+    "Bridging software that connects to records",
+    "Making Tax Digital for VAT",
+    "Blindness or impaired vision",
+    "Deafness or impaired hearing",
+    "Motor or physical difficulties",
+    "Cognitive impairments",
+    "HMRC Assist (Submission Feedback)",
+    "UK property",
+    "Foreign property",
+    "UK interest",
+    "UK dividends",
+    "State Pension income",
+    "Private pension incomes",
+    "Partner income from a partnership",
+    "Foreign dividends",
+    "Foreign interest",
+    "Construction Industry Scheme",
+    "Charitable giving",
+    "Capital Gains",
+    "Student Loan",
+    "Marriage Allowance",
+    "Voluntary Class 2 National Insurance",
+    "High Income Child Benefit Charge"
+   ],
+   "detail_checked": "2026-11-30",
+   "name_checked": null,
+   "tax_return_status": null,
+   "source_submission_summary": null
+  },
+  {
+   "id": "3743",
+   "name": "My Rental Accounts",
+   "website": "https://myrentalaccounts.com/",
+   "hmrc_url": "https://www.tax.service.gov.uk/find-making-tax-digital-income-tax-software/product-details?productId=3743",
+   "free_version": true,
+   "creates_records": true,
+   "bridging": true,
+   "vat": false,
+   "welsh": false,
+   "hmrc_assist": false,
+   "sole_trader": false,
+   "landlord": true,
+   "foreign_property": true,
+   "submissions": "Quarterly updates",
+   "income_sources": "UK property, Foreign property",
+   "price": "Free version available",
+   "featured": false,
+   "ready": [
+    "Free version",
+    "Agent software",
+    "Individual software",
+    "Standard update period (6 April to 5 April)",
+    "Software that creates digital records",
+    "Bridging software that connects to records",
+    "Blindness or impaired vision",
+    "Deafness or impaired hearing",
+    "Motor or physical difficulties",
+    "Cognitive impairments",
+    "UK property",
+    "Foreign property"
+   ],
+   "in_development": [],
+   "cis": false,
+   "mobile_app": null,
+   "not_included": [
+    "Calendar update period (1 April to 31 March)",
+    "Making Tax Digital for VAT",
+    "HMRC Assist (Submission Feedback)",
+    "Sole trader",
+    "UK interest",
+    "Employment (PAYE)",
+    "UK dividends",
+    "State Pension income",
+    "Private pension incomes",
+    "Partner income from a partnership",
+    "Foreign dividends",
+    "Foreign interest",
+    "Private pension contributions",
+    "Construction Industry Scheme",
+    "Charitable giving",
+    "Capital Gains",
+    "Student Loan",
+    "Marriage Allowance",
+    "Voluntary Class 2 National Insurance",
+    "High Income Child Benefit Charge"
+   ],
+   "detail_checked": "2026-11-30",
+   "name_checked": null,
+   "tax_return_status": null,
+   "source_submission_summary": null
   }
  ],
- "inventory_checked": "2026-11-23",
- "verification_note": "Inventory IDs/names reconciled 2026-11-23 (185 on HMRC). Full details checked 2026-11-23 for the 6 new IDs 3725, 3728, 3731, 3734, 3737, 3740 and for 3177, 3210, 3345, 3420, 3629, 3677, 3695, 3707, 3710, 3713, 3722 (TaxCalc, Zoho, DIY Tax, Nexus, TradeKit, Finantr, ActiveSoft-MTD, LetSort, Mint Books, MileClear, TradeKit Free). Earlier full checks: 2026-11-16 and 2026-11-08 as recorded per product in detail_checked."
+ "inventory_checked": "2026-11-30",
+ "verification_note": "Inventory IDs/names reconciled 2026-11-30 (187 on HMRC). Full details checked 2026-11-30 for the 2 new IDs 3746, 3743 (SansDrama, My Rental Accounts) and for 3123, 3126, 3186, 3336, 3420, 3435, 3593, 3608, 3632, 3638, 3647, 3662, 3710, 3737 (123 Sheets, Absolute Excel Income Tax Filer/Top Up Tax, Xero, Landlord Studio, Nexus by Landlord Studio, Andica MTD ITSA Software, IQ Books, MTDKit, Debbie, LedgerlyPro, RentFig, TaxBridge by Filr, Mint Books, TaxEase UK). Earlier full checks: 2026-11-23, 2026-11-16 and 2026-11-08 as recorded per product in detail_checked."
 }
