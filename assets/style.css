@@ -12,8 +12,9 @@ header.site.scrolled .nav{box-shadow:0 12px 30px -18px rgba(14,27,38,.3)}
 .nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;align-items:center}
 .nav ul a{color:var(--ink);text-decoration:none;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;font-weight:500;opacity:.7;transition:opacity .2s}.nav ul a:hover,.nav ul a[aria-current]{opacity:1}
 .nav ul li:last-child a{opacity:1;background:var(--ink);color:#fff;padding:10px 16px;border-radius:999px}
+.nav ul a,.nav .brand{white-space:nowrap}
 .menu-btn{display:none;background:var(--ink);color:#fff;border:0;border-radius:999px;padding:10px 16px;font:500 .72rem var(--sans);letter-spacing:.14em;text-transform:uppercase}
-@media(max-width:900px){.menu-btn{display:block}.nav ul{display:none;position:absolute;top:70px;left:16px;right:16px;flex-direction:column;align-items:stretch;gap:0;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:10px 22px 18px}.nav ul.open{display:flex}.nav ul a{display:block;padding:13px 0;opacity:1;border-bottom:1px solid var(--line)}.nav ul li:last-child a{margin-top:12px;text-align:center}}
+@media(max-width:1100px){.menu-btn{display:block}.nav ul{display:none;position:absolute;top:70px;left:16px;right:16px;flex-direction:column;align-items:stretch;gap:0;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:10px 22px 18px}.nav ul.open{display:flex}.nav ul a{display:block;padding:13px 0;opacity:1;border-bottom:1px solid var(--line)}.nav ul li:last-child a{margin-top:12px;text-align:center}}
 h1,h2,h3{font-family:var(--serif);font-weight:300;font-variation-settings:"opsz" 72;letter-spacing:-.02em;line-height:1.1;margin:0 0 .45em}
 h1{font-size:clamp(2.4rem,5.6vw,4.6rem);line-height:1.08;letter-spacing:-.025em}h1 em,h2 em{color:var(--accent)}
 h2{font-size:clamp(2rem,4vw,3.2rem);margin-top:1.4em}h3{font-size:1.55rem}
