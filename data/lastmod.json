@@ -1,7 +1,7 @@
 {
  "": {
-  "hash": "b3aa7f010e1abea463a35beaadd9ae3dc987cb1bdfc661e412ea0a96013fd80c",
-  "lastmod": "2026-12-06"
+  "hash": "9c850d31ea1d5d01426afdc511ff77f889f95e175dd0a49bdd68812d471a181d",
+  "lastmod": "2026-12-07"
  },
  "about/": {
   "hash": "82a5a24b0e914f72f0ebaad661e9f8fe89f804837822ff68d95f5465262d6fac",
@@ -44,52 +44,52 @@
   "lastmod": "2026-11-16"
  },
  "finder/": {
-  "hash": "90f891c6c7470dd3248719ef4589a33398f1ff2368a067142e84d6d9e9dbc4be",
-  "lastmod": "2026-12-06"
+  "hash": "aac35dfc23a4593d0a5e5ef1719ae539d248de0de9ce33e11052f989e7034a23",
+  "lastmod": "2026-12-07"
  },
  "guides/30k-threshold-april-2027/": {
-  "hash": "07c261368ed526894361c85946446dcda4570dde761dfc2a0540a5ea8eaa51eb",
-  "lastmod": "2026-11-23"
+  "hash": "b93bbe429dcd081cafe59ddcbfe59fdbdb8e7c68fbb17f317c8b0cf02de21985",
+  "lastmod": "2026-12-07"
  },
  "guides/7-november-deadline/": {
-  "hash": "ca35a6f391b8c9e259057c442952d57c06d362f9e9653aa0e3feb0bf01998d5b",
-  "lastmod": "2026-11-23"
+  "hash": "66efa1a4b1f6d1dc2ed53d40daa69ddcb41e41208bdf0de1a13ffee2446ac89a",
+  "lastmod": "2026-12-07"
  },
  "guides/bridging-software/": {
-  "hash": "666e82356f535c2f6fd976aeb47475b12ee03bcdc96128e6a2e4ef0f97f22aa9",
-  "lastmod": "2026-11-11"
+  "hash": "1ff6afc44e3d06c9044c1ab8245226ef2e82207f932f3fccb4545df2c41a0d8b",
+  "lastmod": "2026-12-07"
  },
  "guides/deadline-calendar/": {
-  "hash": "7c605e8c51c704c287088d34316508acb9cf853fca5201976d724fa480af2fe0",
-  "lastmod": "2026-12-06"
+  "hash": "a63ff2322adcfcfe55d2597adc91e9ba764ee4abeef025a7e62bb3b37bec9fdc",
+  "lastmod": "2026-12-07"
  },
  "guides/deadlines/": {
-  "hash": "2d3ff5d7b265bf45aea8f51ca79741e1c20c0045c74b1288aa80b487a849df7b",
-  "lastmod": "2026-11-11"
+  "hash": "e041c92e30ffb25c71663771b9c9180cb5ec3a12875ecb836518917e49a2bfb2",
+  "lastmod": "2026-12-07"
  },
  "guides/how-to-choose-an-acsp/": {
-  "hash": "f70758425b18b47542a884c811d4c0f1f4a9a3afd3154d5092131fd6aeab47d9",
-  "lastmod": "2026-11-22"
+  "hash": "0806920bc35be422fddfbaa19e2151d698bbb4a5eddabcb84b7b00b90f58602d",
+  "lastmod": "2026-12-07"
  },
  "guides/landlords/": {
-  "hash": "d2fee214565fc27dd292cfdc2a3eb2bf9f6c394ebb8c8faa1298fd3d4780e24b",
-  "lastmod": "2026-11-11"
+  "hash": "ddeabfff591f0222692cf7576eae4a21371216bcea73b3bbe4fbc4bdbe19d5e3",
+  "lastmod": "2026-12-07"
  },
  "guides/missed-quarterly-deadline/": {
-  "hash": "78a6a90e878c7f184865b2cecfc8f28640c045688b0c3e4a5c7fb841d8a84599",
-  "lastmod": "2026-11-23"
+  "hash": "a130e9828bbcd91717273b9f413f8f87063082ac278d725c0d2b570b35f49921",
+  "lastmod": "2026-12-07"
  },
  "guides/tradespeople/": {
-  "hash": "f7c2a9d48ca9516e5b44bd19279c3edd7f516c2853e3ae6a18a8957ae9f11f72",
-  "lastmod": "2026-12-06"
+  "hash": "ddfeab925713520a1b2ec1846eb8ff3d190f415cd7c7ae0ee6e28fc39fdd5424",
+  "lastmod": "2026-12-07"
  },
  "newsletter/": {
-  "hash": "f32416eb2d95ca0178f1a592eceef37affc4f9bd533cb5045f1174a694398fbb",
-  "lastmod": "2026-10-18"
+  "hash": "6cd82a3aa5e700b275544423aed74e0130e3ef36a309e51787e6df9aec5b17e5",
+  "lastmod": "2026-12-07"
  },
  "privacy/": {
-  "hash": "9c89095a10f9dc2d6133212816b2ff694df8d5ed0e59fdae2628314313f60d0a",
-  "lastmod": "2026-10-29"
+  "hash": "9f4242023abd782dd3417eca4a4530db03fef5d61059b5d38d5ae2a6e08252d0",
+  "lastmod": "2026-12-07"
  },
  "sponsor/": {
   "hash": "d7fc4866610f3a583327e432de11c93eb55d86dd9fbc2e0a020d4ef07e04949f",
@@ -104,7 +104,7 @@
   "lastmod": "2026-11-22"
  },
  "workbook/": {
-  "hash": "7889bd1516e6ad76403464bbe79eefd674c10640a4642b043b9cf36e7dee96ff",
-  "lastmod": "2026-11-08"
+  "hash": "b2100a91d4310bc020706ca2b1c2e67292b0a1de3ff9718378ccdc8990dd2f3c",
+  "lastmod": "2026-12-07"
  }
 }
