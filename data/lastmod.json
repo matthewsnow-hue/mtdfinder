@@ -1,7 +1,7 @@
 {
  "": {
-  "hash": "b04613999a291b5b9bc51cba7400f5d80aca9d4279783a56e919980b1785393c",
-  "lastmod": "2026-12-07"
+  "hash": "89e06ab441c833d5be7576088ce8f45efcbe74767939ecfa2b1cb39b2e689ee0",
+  "lastmod": "2026-12-13"
  },
  "about/": {
   "hash": "82a5a24b0e914f72f0ebaad661e9f8fe89f804837822ff68d95f5465262d6fac",
@@ -44,8 +44,8 @@
   "lastmod": "2026-11-16"
  },
  "finder/": {
-  "hash": "aac35dfc23a4593d0a5e5ef1719ae539d248de0de9ce33e11052f989e7034a23",
-  "lastmod": "2026-12-07"
+  "hash": "a4de3024bf5ba6c15af7ac961328621a85f477ed15dcfbc3cecb24cbe313c002",
+  "lastmod": "2026-12-13"
  },
  "guides/30k-threshold-april-2027/": {
   "hash": "b93bbe429dcd081cafe59ddcbfe59fdbdb8e7c68fbb17f317c8b0cf02de21985",
@@ -60,8 +60,8 @@
   "lastmod": "2026-12-07"
  },
  "guides/deadline-calendar/": {
-  "hash": "a63ff2322adcfcfe55d2597adc91e9ba764ee4abeef025a7e62bb3b37bec9fdc",
-  "lastmod": "2026-12-07"
+  "hash": "e8796d926c6e96c7ee8c95b509247fa44bdd713e5c7c8a21f8b62a0494078b5f",
+  "lastmod": "2026-12-13"
  },
  "guides/deadlines/": {
   "hash": "e041c92e30ffb25c71663771b9c9180cb5ec3a12875ecb836518917e49a2bfb2",
@@ -80,8 +80,8 @@
   "lastmod": "2026-12-07"
  },
  "guides/tradespeople/": {
-  "hash": "ddfeab925713520a1b2ec1846eb8ff3d190f415cd7c7ae0ee6e28fc39fdd5424",
-  "lastmod": "2026-12-07"
+  "hash": "e2fbfd4b2b8dac472e3c5378299bc68931f2275a186a7af5d0f20256894d490b",
+  "lastmod": "2026-12-13"
  },
  "newsletter/": {
   "hash": "6cd82a3aa5e700b275544423aed74e0130e3ef36a309e51787e6df9aec5b17e5",
