@@ -4733,7 +4733,7 @@
   {
    "id": "3593",
    "name": "IQ Books",
-   "website": "https://reconcileiq.com/iqbooks?utm_source=gov.uk&utm_medium=referral",
+   "website": "https://reconcileiq.com/iqbooks",
    "hmrc_url": "https://www.tax.service.gov.uk/find-making-tax-digital-income-tax-software/product-details?productId=3593",
    "free_version": true,
    "creates_records": true,
