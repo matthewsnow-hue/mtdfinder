@@ -8,7 +8,7 @@
   "lastmod": "2026-10-26"
  },
  "acsp/": {
-  "hash": "44f45af2c41b03020873bbe05dfc2818de0945abb89cb4042a3f6a5846894eac",
+  "hash": "75e5a7cb2d64cc1b3500817746277eab83a3e63a4b65616fbf7d15d8dcd75550",
   "lastmod": "2026-12-14"
  },
  "acsp/birmingham/": {
@@ -20,7 +20,7 @@
   "lastmod": "2026-12-14"
  },
  "acsp/devon/": {
-  "hash": "4fe5d3a36ca9a3048c0b44c05f56f4590d4c0b70af3b74fbf72e1260139478fe",
+  "hash": "57059cda82cd868ff295f2245429a4de717d333e1edec51d122e553408454d0d",
   "lastmod": "2026-12-14"
  },
  "acsp/glasgow/": {
@@ -40,16 +40,16 @@
   "lastmod": "2026-11-11"
  },
  "faq/": {
-  "hash": "971d05be0ff2f6c0a589f57f064375d3425eb8e3671830a0083c015ee9f1ff18",
-  "lastmod": "2026-11-16"
+  "hash": "8a914e1a37b985c5fb98b53ff8a842cb64942c5e3d54e3ad98f613f7967075ae",
+  "lastmod": "2026-12-14"
  },
  "finder/": {
   "hash": "7c46a36fe4a25074daf70a9fb5224c1f3387c1b0db3823ef30927b38bdbdb77b",
   "lastmod": "2026-12-13"
  },
  "guides/30k-threshold-april-2027/": {
-  "hash": "b93bbe429dcd081cafe59ddcbfe59fdbdb8e7c68fbb17f317c8b0cf02de21985",
-  "lastmod": "2026-12-07"
+  "hash": "7d2b38e35c43a0ca3b6104b2ade5353b6f23d04b8e424a2cb48fab7097c098c8",
+  "lastmod": "2026-12-14"
  },
  "guides/7-november-deadline/": {
   "hash": "66efa1a4b1f6d1dc2ed53d40daa69ddcb41e41208bdf0de1a13ffee2446ac89a",
@@ -68,8 +68,8 @@
   "lastmod": "2026-12-07"
  },
  "guides/how-to-choose-an-acsp/": {
-  "hash": "0806920bc35be422fddfbaa19e2151d698bbb4a5eddabcb84b7b00b90f58602d",
-  "lastmod": "2026-12-07"
+  "hash": "785faf1fd90a711db29bc025723634208c2b3e6f253cbd878c3fac021c1443d9",
+  "lastmod": "2026-12-14"
  },
  "guides/landlords/": {
   "hash": "ddeabfff591f0222692cf7576eae4a21371216bcea73b3bbe4fbc4bdbe19d5e3",
