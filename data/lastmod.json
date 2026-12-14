@@ -8,32 +8,56 @@
   "lastmod": "2026-10-26"
  },
  "acsp/": {
-  "hash": "57df5371ea8a82595ed82917415463897a5d728a7beb1751df083771003762b8",
-  "lastmod": "2026-12-14"
+  "hash": "f4504a4010dd4675ba371d1120ec04362e048688e89a1ab9d293c2648e76cb22",
+  "lastmod": "2026-12-15"
+ },
+ "acsp/belfast/": {
+  "hash": "dadd4c26133eb2848a99d6c479a81fafeafe1fc6fecab562c07807db7d65edb6",
+  "lastmod": "2026-12-15"
  },
  "acsp/birmingham/": {
-  "hash": "8c367d08c0ae9a77af0bc4b500fbad6467f816cd919316310bbd76e1977c4982",
-  "lastmod": "2026-12-14"
+  "hash": "066d7702a9d6e107aa44f581d21b8c39dfb74958d9fae479d6b705f4538f34d5",
+  "lastmod": "2026-12-15"
  },
  "acsp/bristol/": {
-  "hash": "caa7ab8e2b4df9ee1e88b92332a42fdaef2860df443145a82baac9339e860c35",
-  "lastmod": "2026-12-14"
+  "hash": "ba173f520de9883ef3b3c164b7272858d179fdf9588edb0c16a8d6196802f87c",
+  "lastmod": "2026-12-15"
+ },
+ "acsp/cardiff/": {
+  "hash": "2f77d08fcf6b913681462165af441a2ec674c5879dc5c9f9ceeb8999c45c6387",
+  "lastmod": "2026-12-15"
  },
  "acsp/devon/": {
-  "hash": "57059cda82cd868ff295f2245429a4de717d333e1edec51d122e553408454d0d",
-  "lastmod": "2026-12-14"
+  "hash": "fb3c40c978a127139d2f4e9c2e1d626c2d2e43296e9113dd6a2aaa587c671e27",
+  "lastmod": "2026-12-15"
+ },
+ "acsp/edinburgh/": {
+  "hash": "97b5eaac4c6aff0ddaa4027c3c89e7b9943a0ddb694e6549f30173be6809d960",
+  "lastmod": "2026-12-15"
  },
  "acsp/glasgow/": {
-  "hash": "72537268e11cf457f8caf78adaf83162e29aa90e2e51856cf8a02e5abb86f454",
-  "lastmod": "2026-12-14"
+  "hash": "b2d0ab7b6217caa8dd7c930b5e9b4de357b96429ccc7bbf3755b096db69dd19c",
+  "lastmod": "2026-12-15"
+ },
+ "acsp/leicester/": {
+  "hash": "0ae60f26792f7d003294381da582c1648e080c9069bd7b7557256de827267e92",
+  "lastmod": "2026-12-15"
  },
  "acsp/london/": {
-  "hash": "6503760387854f2324be7134b95ddb7500b3c8d40b1a96b41eed0def226df595",
-  "lastmod": "2026-12-14"
+  "hash": "26f6a4ea236c3272d1298065870e1c2f226d65b4d93d9e41459b782698563604",
+  "lastmod": "2026-12-15"
  },
  "acsp/manchester/": {
-  "hash": "7fa023d2f93a702078cb182b7294495c34319339921888f5c485e4700bedd19c",
-  "lastmod": "2026-12-14"
+  "hash": "fdcfb42a4b5d5db664d42b531c09534f36a2da717421a77bb1b8f506cc553b27",
+  "lastmod": "2026-12-15"
+ },
+ "acsp/milton-keynes/": {
+  "hash": "f4b0a3f961020a0471cac2e8c5438baaec3d5554ba198541ba4ec98381c2de1f",
+  "lastmod": "2026-12-15"
+ },
+ "acsp/sheffield/": {
+  "hash": "c54451decc281c2660999fe25fee132fe75f1b91a2239c498ded03dbf4bab356",
+  "lastmod": "2026-12-15"
  },
  "disclaimer/": {
   "hash": "a2748b1c8a58b914307f1f316d31270d779864740f5833fe512b992251dd8204",

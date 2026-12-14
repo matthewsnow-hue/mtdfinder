@@ -513,7 +513,9 @@ PLACES=[
  {"slug":"birmingham","name":"Birmingham","kind":"town","agents":[a for a in _AG if _town_norm(a["t"])=="birmingham"],"scope":"Birmingham as the town"},
  {"slug":"glasgow","name":"Glasgow","kind":"town","agents":[a for a in _AG if _town_norm(a["t"])=="glasgow"],"scope":"Glasgow as the town"},
  {"slug":"bristol","name":"Bristol","kind":"town","agents":[a for a in _AG if _town_norm(a["t"])=="bristol"],"scope":"Bristol as the town"},
-]
+ # Batch 2 (14 Dec 2026): town pages, same rule as batch 1 (town field match, 5+ agents). Matthew yes to the six towns and their wording 15 Dec 2026 00:06 GMT.
+]+[{"slug":_s,"name":_n,"kind":"town","agents":[a for a in _AG if _town_norm(a["t"])==_s.replace("-"," ")],"scope":f"{_n} as the town"}
+   for _s,_n in [("milton-keynes","Milton Keynes"),("leicester","Leicester"),("sheffield","Sheffield"),("edinburgh","Edinburgh"),("cardiff","Cardiff"),("belfast","Belfast")]]
 for _p in PLACES:
     if _p["kind"]=="town" and len(_p["agents"])<MIN_TOWN:raise SystemExit(f"{_p['name']} has fewer than {MIN_TOWN} agents; it belongs in a county page")
 PLACES=[_p for _p in PLACES if _p["agents"]]
@@ -623,7 +625,7 @@ def _place_page(p):
       +prose(lists+_checks("../../")+f"""<h2>Other places</h2><p>Search the whole list on <a href="../">Find an ACSP</a>, or try:</p><ul>{others}</ul>
 <p class="small">Data: Companies House, <a href="{ACSP_LIST}" rel="noopener">list of ACSPs</a> (published {_ad('source_active_updated')}), with anyone on the <a href="{ACSP_CEASED}" rel="noopener">ceased or suspended list</a> (published {_ad('source_ceased_updated')}) removed. Contains public sector information licensed under the <a href="{OGL}" rel="noopener">Open Government Licence v3.0</a>. We show the postcode district only. Town and postcode are as published by Companies House. General information, not legal or tax advice. MTD Finder isn't affiliated with Companies House or HMRC.</p>
 <p class="small">Accountant or solicitor on the list? <a href="../../sponsor/#accountants">Featured accountant slots</a> are available. They are labelled and never change the order.</p>"""))
-    page(path,"ACSPs in Devon (Exeter, Plymouth, Torbay): Companies House authorised agents" if p["slug"]=="devon" else f"ACSPs in {name}: Companies House authorised agents list",f"{n:,} Companies House authorised agents (ACSPs) for {p['scope']}, by AML supervisor and postcode. Independent, not run by Companies House.",body,
+    page(path,"ACSPs in Devon (Exeter, Plymouth, Torbay): Companies House authorised agents" if p["slug"]=="devon" else f"ACSPs in {name}: Companies House authorised agents",f"{n:,} Companies House authorised agents (ACSPs) for {p['scope']}, by AML supervisor and postcode. Independent, not run by Companies House.",body,
          extra_ld={"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":SITE+"/"},{"@type":"ListItem","position":2,"name":"Find an ACSP","item":SITE+"/acsp/"},{"@type":"ListItem","position":3,"name":name,"item":SITE+"/"+path}]},signup=False)
 for _p in PLACES:_place_page(_p)
 
