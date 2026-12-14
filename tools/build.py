@@ -490,7 +490,7 @@ if _devon_agents:
     _devon_html=(
         '<section class="wrap" id="devon"><div class="card reveal"><h2 style="margin-top:0">ACSPs in Devon</h2>'
         f"<p>{_devon_n} authorised agents on Companies House's public list have a town or postcode area in Devon (the ceremonial county, which includes Plymouth and Torbay). The official list may be incomplete, and Companies House does not endorse the agents on it. Use the <a href=\"#acsp-search\">search</a> above for a town or postcode, or browse the Devon entries below.</p>"
-        f"<table><thead><tr><th>Name</th><th>Town</th><th>Postcode area</th><th>AML supervisor</th></tr></thead><tbody>{_devon_rows}</tbody></table>"
+        f"<div style=\"overflow-x:auto\"><table><thead><tr><th>Name</th><th>Town</th><th>Postcode area</th><th>AML supervisor</th></tr></thead><tbody>{_devon_rows}</tbody></table></div>"
         f'<p class="small">Town and postcode area are as published by Companies House, with the postcode shortened to the area only. One official town field is simply "Devon". Data: <a href="{ACSP_LIST}" rel="noopener">Companies House list of ACSPs</a>, same extract as the search above.</p></div></section>'
     )
 
