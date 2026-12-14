@@ -18,8 +18,11 @@ def dec(b):
     try:return b.decode("utf-8-sig")
     except UnicodeDecodeError:return b.decode("cp1252")
 def norm(s):return re.sub(r"\s+"," ",s).strip().upper()
+# A full UK postcode: outward code (area letters, digit, optional digit or letter) + inward code (digit, 2 letters).
+# Anything else (overseas postal codes, blanks, stray text) gives "" so it is never shown as a district.
+_UK_PC=re.compile(r"^([A-Z]{1,2}[0-9][A-Z0-9]?)([0-9][A-Z]{2})$")
 def district(pc):
-    pc=norm(pc).replace(" ","");return pc[:-3] if len(pc)>=5 else ""
+    m=_UK_PC.match(norm(pc).replace(" ",""));return m.group(1) if m else ""
 SMALL={"ON","UPON","UNDER","LE","BY","IN","THE","DE","LA","EN","SUR"}
 def town(s):
     """Title-case a town: lower case after an apostrophe (Bishop's Stortford), and lower-case
